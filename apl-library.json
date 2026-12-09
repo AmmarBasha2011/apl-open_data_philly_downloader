@@ -1,20 +1,20 @@
 {
-  "name": "open_data_philly_downloader",
-  "package": "open-data-philly-downloader",
-  "version": "1.0.0",
-  "title": "مكتبة open_data_philly_downloader — مكتبة odp_downloader للغة APL للغة APL",
-  "description": "مكتبة odp_downloader للغة APL. كلمات عربية للغة APL تلف حزمة odp_downloader.",
-  "entry": "open_data_philly_downloader_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "open-data-philly-downloader"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "open_data_philly_downloader"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-open_data_philly_downloader"
+ "name": "open_data_philly_downloader",
+ "package": "open-data-philly-downloader",
+ "version": "1.0.0",
+ "title": "مكتبة open_data_philly_downloader للغة APL",
+ "description": "مكتبة odp_downloader للغة APL. كلمات عربية للغة APL تلف حزمة odp_downloader.",
+ "entry": "open_data_philly_downloader_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "open-data-philly-downloader"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "open_data_philly_downloader"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-open_data_philly_downloader"
 }
